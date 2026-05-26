@@ -1,0 +1,12 @@
+{
+  "name": "bcqs",
+  "version": "1.0.0",
+  "description": "MedQuery AI - Medical Exam Engine",
+  "main": "app.js",
+  "dependencies": {
+    "dotenv": "^16.4.5"
+  },
+  "scripts": {
+    "start": "node app.js"
+  }
+}
